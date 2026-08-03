@@ -209,7 +209,7 @@ const LIKERT_NOTE = "1 = Rất thấp/Kém · 2 = Thấp · 3 = Trung bình · 4
 
 // URL Google Sheets Webhook mặc định cho Mẫu 02
 const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwcCUvkth1jbrELvBwebsB5iQMKj0u2sY04uxxW_XdmKFol1q_I4iM9k-ChxdczU7JCow/exec"; 
-let WEBHOOK_URL = DEFAULT_WEBHOOK_URL || localStorage.getItem("survey_webhook_url_mau02") || "";
+let WEBHOOK_URL = DEFAULT_WEBHOOK_URL;
 
 // ---- Bộ câu hỏi Mẫu 02 (Nhóm 2) ----
 const SECTIONS = [
